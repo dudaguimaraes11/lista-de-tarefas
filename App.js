@@ -159,6 +159,6 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     color: '#888',
     fontSize: 16,
-    marginTop: 30,
+    marginTop: 39,
   },
 });
